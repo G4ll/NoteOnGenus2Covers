@@ -70,6 +70,13 @@ fY_check := (t^3 + a*t^2 + b*t + c)*(4*c*t^3 + b^2*t^2 + 2*b*c*t + c^2);
 fY eq fY_check/Coefficients(fY_check)[7];
 "--------------------";
 
+"To normalize the model of Y,
+    we take a twist of E:
+    instead of y^2=...,
+    we consider d*y^2=...
+    with d =", Coefficients(Numerator(composition))[10];
+
+"--------------------";
 
 
 adjusting_factor := FieldOfFractions(P)!1;
